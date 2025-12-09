@@ -1,0 +1,55 @@
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* Host api.supertext.com:443 was resolved.
+* IPv6: (none)
+* IPv4: 74.242.204.55
+*   Trying 74.242.204.55:443...
+* schannel: disabled automatic use of client certificate
+* ALPN: curl offers http/1.1
+* ALPN: server accepted http/1.1
+* Established connection to api.supertext.com (74.242.204.55 port 443) from 172.20.10.12 port 64038 
+* using HTTP/1.x
+> GET /v1/features HTTP/1.1
+
+> Host: api.supertext.com
+
+> User-Agent: curl/8.16.0
+
+> Accept: */*
+
+> Authorization: Supertext-Auth-Key 06YTBLm7fbeC/qV9QXNHQexrJ0dYmHT3wAkqWAf3vmVkedsEoGfznysTcUUAuBROyLoyt6IsksD+KPi7MHki6dzEKqQghidYAJ48GgM/mkO94mZbE8r10ktXcGnEF2BHJ3VgMXO/XFri7gtdrp3j0CVLGhpJFQhwxknSdlurtl+fYajPM1EYDIfQdiLfpFva
+
+> 
+
+* Request completely sent off
+* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0* schannel: remote party requests renegotiation
+* schannel: renegotiating SSL/TLS connection
+* schannel: SSL/TLS connection renegotiated
+< HTTP/1.1 401 Unauthorized
+
+< Date: Tue, 02 Dec 2025 18:46:21 GMT
+
+< Content-Type: application/json
+
+< Content-Length: 69
+
+< Connection: keep-alive
+
+< x-request-id: 224444afb7367cfa62bd75bccc3c3cb7
+
+< x-correlation-id: 0256611c-547c-4c80-825d-24102e769ef6
+
+< Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+< 
+
+{ [69 bytes data]
+
+100    69  100    69    0     0    375      0 --:--:-- --:--:-- --:--:--   383
+* Connection #0 to host api.supertext.com:443 left intact
+{"error_code":"API_KEY_INVALID","message":"Invalid API key provided"}
